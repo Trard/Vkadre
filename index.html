@@ -73,6 +73,7 @@ details:has(.trace:empty){display:none}
 .match-reason:empty{display:none}
 .match-reason.ai-summary{padding:12px 14px;background:#35131d;border:1px solid #763045;border-left:3px solid var(--ivi-button);border-radius:8px;color:var(--ink)}
 .reason-label{display:block;font-size:12px;font-weight:650;line-height:1.3;color:var(--muted);margin-bottom:5px}
+.ai-summary .reason-label::before{content:"✦" / "";display:inline-block;margin-inline-end:5px;color:#ff4545;font-size:16px;line-height:1;vertical-align:-1px}
 .notice{border-top:1px solid var(--line);padding:19px 0;color:#e4e0ea}
 .notice .examples button{padding:8px 14px;background:#302c3b;border:0;border-radius:6px}
 .notice .examples button:first-child{background:var(--pink);color:white}
@@ -242,7 +243,7 @@ function card(row){
   reason.replaceChildren(...row.pairReasons.map((text,i)=>el('span','pair-line',(i?'Второму: ':'Первому: ')+text)));
  }
  if(row.reasonKind==='ai')reason.classList.add('ai-summary');
- const label={quote:'Цитата',catalog:'По данным каталога',duo:'Для двоих'}[row.reasonKind];
+ const label={ai:'ИИ о вашем запросе',quote:'Цитата',catalog:'По данным каталога',duo:'Для двоих'}[row.reasonKind];
  if(label && reason.textContent)reason.prepend(el('span','reason-label',label));
  article.append(wrap,reason);
  if(row.uncertainty)article.append(el('p','match-reason','Не подтверждено: '+row.uncertainty));
