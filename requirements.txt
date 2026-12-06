@@ -1,0 +1,9 @@
+httpx==0.28.1
+numpy==2.5.5
+onnxruntime==1.32.0
+tokenizers==0.22.2
+snowballstemmer==3.2.1
+pymorphy3==2.0.6
+rapidfuzz==3.14.7
+pyspellchecker==0.9.1
+pymorphy3-dicts-ru==2.4.417150.4580142

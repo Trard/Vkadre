@@ -1,0 +1,35 @@
+# Локальная конфигурация и учётные данные
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.token
+/secrets/
+/credentials/
+
+# Каталог, корпуса, индексы и веса моделей
+/data/
+/enriched*/
+/film_knowledge/
+/artifacts/
+/benchmark/results/
+*.sqlite*
+*.db
+*.npy
+*.npz
+*.onnx
+*.jsonl
+*.zip
+*.tar*
+*.gz
+
+# Локальное окружение и кеши
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.DS_Store
